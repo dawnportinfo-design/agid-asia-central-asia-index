@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "agid-index-repository-manifest-v0.1",
+  "repository": "agid-asia-central-asia-index",
+  "kind": "region-index",
+  "owner": "dawnportinfo-design",
+  "canonicalContinent": "asia",
+  "region": "central_asia",
+  "stage": "wave-0-index",
+  "dataReady": true,
+  "sourcePlanVersion": "agid-asia-repository-creation-plan-v1",
+  "generatedAt": "2026-06-29T04:53:08.138Z",
+  "privacy": {
+    "rawAddressStorage": false,
+    "recipientStorage": false,
+    "precisePrivateCoordinates": false,
+    "witnessMaterial": false,
+    "privateKeys": false
+  },
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-kz",
+      "kind": "country-parent",
+      "countryCode": "KZ",
+      "countryName": "Kazakhstan",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-uz",
+      "kind": "country-parent",
+      "countryCode": "UZ",
+      "countryName": "Uzbekistan",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-kg",
+      "kind": "country-parent",
+      "countryCode": "KG",
+      "countryName": "Kyrgyzstan",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-tj",
+      "kind": "country-parent",
+      "countryCode": "TJ",
+      "countryName": "Tajikistan",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-tm",
+      "kind": "country-parent",
+      "countryCode": "TM",
+      "countryName": "Turkmenistan",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    }
+  ]
+}

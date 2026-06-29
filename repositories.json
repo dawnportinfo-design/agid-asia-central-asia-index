@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "agid-related-repositories-v0.1",
+  "repository": "agid-asia-central-asia-index",
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-kz",
+      "kind": "country-parent",
+      "region": "central_asia",
+      "countryCode": "KZ",
+      "countryName": "Kazakhstan",
+      "parentRepository": "agid-asia-central-asia-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Kazakhstan; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-uz",
+      "kind": "country-parent",
+      "region": "central_asia",
+      "countryCode": "UZ",
+      "countryName": "Uzbekistan",
+      "parentRepository": "agid-asia-central-asia-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Uzbekistan; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-kg",
+      "kind": "country-parent",
+      "region": "central_asia",
+      "countryCode": "KG",
+      "countryName": "Kyrgyzstan",
+      "parentRepository": "agid-asia-central-asia-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Kyrgyzstan; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-tj",
+      "kind": "country-parent",
+      "region": "central_asia",
+      "countryCode": "TJ",
+      "countryName": "Tajikistan",
+      "parentRepository": "agid-asia-central-asia-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Tajikistan; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-tm",
+      "kind": "country-parent",
+      "region": "central_asia",
+      "countryCode": "TM",
+      "countryName": "Turkmenistan",
+      "parentRepository": "agid-asia-central-asia-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Turkmenistan; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    }
+  ]
+}
